@@ -2804,20 +2804,20 @@ arches:
     name: setup
     evr: 2.13.7-10.el9
     sourcerpm: setup-2.13.7-10.el9.src.rpm
-  - url: https://rhsm-pulp.corp.redhat.com/content/dist/rhel9/9/aarch64/baseos/os/Packages/s/sg3_utils-1.47-12.el9.aarch64.rpm
+  - url: https://rhsm-pulp.corp.redhat.com/content/dist/rhel9/9/aarch64/baseos/os/Packages/s/sg3_utils-1.47-12.el9_9.1.aarch64.rpm
     repoid: rhel-9-for-aarch64-baseos-rpms
-    size: 1017919
-    checksum: sha256:ddcc84e68681f0475d9553b203573f56c2658b07a084cf663f26a97f5e95e20d
+    size: 1019532
+    checksum: sha256:6f103bfa3610e4eaddb030307cb6e5a74779eba6865c4f19952051951c03ec93
     name: sg3_utils
-    evr: 1.47-12.el9
-    sourcerpm: sg3_utils-1.47-12.el9.src.rpm
-  - url: https://rhsm-pulp.corp.redhat.com/content/dist/rhel9/9/aarch64/baseos/os/Packages/s/sg3_utils-libs-1.47-12.el9.aarch64.rpm
+    evr: 1.47-12.el9_9.1
+    sourcerpm: sg3_utils-1.47-12.el9_9.1.src.rpm
+  - url: https://rhsm-pulp.corp.redhat.com/content/dist/rhel9/9/aarch64/baseos/os/Packages/s/sg3_utils-libs-1.47-12.el9_9.1.aarch64.rpm
     repoid: rhel-9-for-aarch64-baseos-rpms
-    size: 105895
-    checksum: sha256:59ff7c71b2a1aab728576231c7e3640ab96c58a4511f64f9e6fccc8cb669516e
+    size: 107346
+    checksum: sha256:800f69315f8111abbf6ad96ff5981e76f92f49e0843987301e65b95275fd1bbd
     name: sg3_utils-libs
-    evr: 1.47-12.el9
-    sourcerpm: sg3_utils-1.47-12.el9.src.rpm
+    evr: 1.47-12.el9_9.1
+    sourcerpm: sg3_utils-1.47-12.el9_9.1.src.rpm
   - url: https://rhsm-pulp.corp.redhat.com/content/dist/rhel9/9/aarch64/baseos/os/Packages/s/shadow-utils-4.9-17.el9.aarch64.rpm
     repoid: rhel-9-for-aarch64-baseos-rpms
     size: 1250325
@@ -4282,12 +4282,12 @@ arches:
     checksum: sha256:3acdbbd63bd77dd8b18210b9d597bd59ddf455ff728067638c54194ac3a8a32b
     name: setup
     evr: 2.13.7-10.el9
-  - url: https://rhsm-pulp.corp.redhat.com/content/dist/rhel9/9/aarch64/baseos/source/SRPMS/Packages/s/sg3_utils-1.47-12.el9.src.rpm
+  - url: https://rhsm-pulp.corp.redhat.com/content/dist/rhel9/9/aarch64/baseos/source/SRPMS/Packages/s/sg3_utils-1.47-12.el9_9.1.src.rpm
     repoid: rhel-9-for-aarch64-baseos-source-rpms
-    size: 1089416
-    checksum: sha256:7226c560bfbbba963e50a0f719f7af4d1f5918d26193bc0bf2cbc6be7e912be6
+    size: 1095078
+    checksum: sha256:816650787e0c603999e5b4bd6897dff621bd5c1aff4b83230a3d7651dabca894
     name: sg3_utils
-    evr: 1.47-12.el9
+    evr: 1.47-12.el9_9.1
   - url: https://rhsm-pulp.corp.redhat.com/content/dist/rhel9/9/aarch64/baseos/source/SRPMS/Packages/s/shadow-utils-4.9-17.el9.src.rpm
     repoid: rhel-9-for-aarch64-baseos-source-rpms
     size: 1722127
@@ -7200,20 +7200,20 @@ arches:
     name: setup
     evr: 2.13.7-10.el9
     sourcerpm: setup-2.13.7-10.el9.src.rpm
-  - url: https://rhsm-pulp.corp.redhat.com/content/dist/rhel9/9/ppc64le/baseos/os/Packages/s/sg3_utils-1.47-12.el9.ppc64le.rpm
+  - url: https://rhsm-pulp.corp.redhat.com/content/dist/rhel9/9/ppc64le/baseos/os/Packages/s/sg3_utils-1.47-12.el9_9.1.ppc64le.rpm
     repoid: rhel-9-for-ppc64le-baseos-rpms
-    size: 1059489
-    checksum: sha256:e015ad2dfb5af413b282fe151dc0a1f41439c5957a1f73a0fa4cd21715cce454
+    size: 1059868
+    checksum: sha256:c7e55b1ad72f15b188d03c8492a78852392684e24f1e6066b6ef28624289a201
     name: sg3_utils
-    evr: 1.47-12.el9
-    sourcerpm: sg3_utils-1.47-12.el9.src.rpm
-  - url: https://rhsm-pulp.corp.redhat.com/content/dist/rhel9/9/ppc64le/baseos/os/Packages/s/sg3_utils-libs-1.47-12.el9.ppc64le.rpm
+    evr: 1.47-12.el9_9.1
+    sourcerpm: sg3_utils-1.47-12.el9_9.1.src.rpm
+  - url: https://rhsm-pulp.corp.redhat.com/content/dist/rhel9/9/ppc64le/baseos/os/Packages/s/sg3_utils-libs-1.47-12.el9_9.1.ppc64le.rpm
     repoid: rhel-9-for-ppc64le-baseos-rpms
-    size: 114578
-    checksum: sha256:f3bb37b0123109e8d652990c7d800f181ec0224401cd96b88a08d8974a7e4862
+    size: 114726
+    checksum: sha256:0d95aadbc9f69caf2c977c2a6aa5857de329a2fda669b979f56fe5dfa3951730
     name: sg3_utils-libs
-    evr: 1.47-12.el9
-    sourcerpm: sg3_utils-1.47-12.el9.src.rpm
+    evr: 1.47-12.el9_9.1
+    sourcerpm: sg3_utils-1.47-12.el9_9.1.src.rpm
   - url: https://rhsm-pulp.corp.redhat.com/content/dist/rhel9/9/ppc64le/baseos/os/Packages/s/shadow-utils-4.9-17.el9.ppc64le.rpm
     repoid: rhel-9-for-ppc64le-baseos-rpms
     size: 1279831
@@ -8684,12 +8684,12 @@ arches:
     checksum: sha256:3acdbbd63bd77dd8b18210b9d597bd59ddf455ff728067638c54194ac3a8a32b
     name: setup
     evr: 2.13.7-10.el9
-  - url: https://rhsm-pulp.corp.redhat.com/content/dist/rhel9/9/ppc64le/baseos/source/SRPMS/Packages/s/sg3_utils-1.47-12.el9.src.rpm
+  - url: https://rhsm-pulp.corp.redhat.com/content/dist/rhel9/9/ppc64le/baseos/source/SRPMS/Packages/s/sg3_utils-1.47-12.el9_9.1.src.rpm
     repoid: rhel-9-for-ppc64le-baseos-source-rpms
-    size: 1089416
-    checksum: sha256:7226c560bfbbba963e50a0f719f7af4d1f5918d26193bc0bf2cbc6be7e912be6
+    size: 1095078
+    checksum: sha256:816650787e0c603999e5b4bd6897dff621bd5c1aff4b83230a3d7651dabca894
     name: sg3_utils
-    evr: 1.47-12.el9
+    evr: 1.47-12.el9_9.1
   - url: https://rhsm-pulp.corp.redhat.com/content/dist/rhel9/9/ppc64le/baseos/source/SRPMS/Packages/s/shadow-utils-4.9-17.el9.src.rpm
     repoid: rhel-9-for-ppc64le-baseos-source-rpms
     size: 1722127
@@ -11595,20 +11595,20 @@ arches:
     name: setup
     evr: 2.13.7-10.el9
     sourcerpm: setup-2.13.7-10.el9.src.rpm
-  - url: https://rhsm-pulp.corp.redhat.com/content/dist/rhel9/9/s390x/baseos/os/Packages/s/sg3_utils-1.47-12.el9.s390x.rpm
+  - url: https://rhsm-pulp.corp.redhat.com/content/dist/rhel9/9/s390x/baseos/os/Packages/s/sg3_utils-1.47-12.el9_9.1.s390x.rpm
     repoid: rhel-9-for-s390x-baseos-rpms
-    size: 1003316
-    checksum: sha256:77cc240a564b1c6fdda6ca447c2544ea7106ab93e1cd73858d583ed0db4144ca
+    size: 1004905
+    checksum: sha256:e34abf92cd3fb3ccd8eabd07b22a6a3199004127249bfc2dd16b87f8b602b947
     name: sg3_utils
-    evr: 1.47-12.el9
-    sourcerpm: sg3_utils-1.47-12.el9.src.rpm
-  - url: https://rhsm-pulp.corp.redhat.com/content/dist/rhel9/9/s390x/baseos/os/Packages/s/sg3_utils-libs-1.47-12.el9.s390x.rpm
+    evr: 1.47-12.el9_9.1
+    sourcerpm: sg3_utils-1.47-12.el9_9.1.src.rpm
+  - url: https://rhsm-pulp.corp.redhat.com/content/dist/rhel9/9/s390x/baseos/os/Packages/s/sg3_utils-libs-1.47-12.el9_9.1.s390x.rpm
     repoid: rhel-9-for-s390x-baseos-rpms
-    size: 104281
-    checksum: sha256:87a63bb9a407d01c561b595732c71534c8e0bc283e54245d17581e2814f4e951
+    size: 105625
+    checksum: sha256:a86a2ca555670897526a2622ba5f37bffe9043b7bfdb7d5aaae14a629f4c9f51
     name: sg3_utils-libs
-    evr: 1.47-12.el9
-    sourcerpm: sg3_utils-1.47-12.el9.src.rpm
+    evr: 1.47-12.el9_9.1
+    sourcerpm: sg3_utils-1.47-12.el9_9.1.src.rpm
   - url: https://rhsm-pulp.corp.redhat.com/content/dist/rhel9/9/s390x/baseos/os/Packages/s/shadow-utils-4.9-17.el9.s390x.rpm
     repoid: rhel-9-for-s390x-baseos-rpms
     size: 1250217
@@ -13049,12 +13049,12 @@ arches:
     checksum: sha256:3acdbbd63bd77dd8b18210b9d597bd59ddf455ff728067638c54194ac3a8a32b
     name: setup
     evr: 2.13.7-10.el9
-  - url: https://rhsm-pulp.corp.redhat.com/content/dist/rhel9/9/s390x/baseos/source/SRPMS/Packages/s/sg3_utils-1.47-12.el9.src.rpm
+  - url: https://rhsm-pulp.corp.redhat.com/content/dist/rhel9/9/s390x/baseos/source/SRPMS/Packages/s/sg3_utils-1.47-12.el9_9.1.src.rpm
     repoid: rhel-9-for-s390x-baseos-source-rpms
-    size: 1089416
-    checksum: sha256:7226c560bfbbba963e50a0f719f7af4d1f5918d26193bc0bf2cbc6be7e912be6
+    size: 1095078
+    checksum: sha256:816650787e0c603999e5b4bd6897dff621bd5c1aff4b83230a3d7651dabca894
     name: sg3_utils
-    evr: 1.47-12.el9
+    evr: 1.47-12.el9_9.1
   - url: https://rhsm-pulp.corp.redhat.com/content/dist/rhel9/9/s390x/baseos/source/SRPMS/Packages/s/shadow-utils-4.9-17.el9.src.rpm
     repoid: rhel-9-for-s390x-baseos-source-rpms
     size: 1722127
@@ -16030,20 +16030,20 @@ arches:
     name: setup
     evr: 2.13.7-10.el9
     sourcerpm: setup-2.13.7-10.el9.src.rpm
-  - url: https://rhsm-pulp.corp.redhat.com/content/dist/rhel9/9/x86_64/baseos/os/Packages/s/sg3_utils-1.47-12.el9.x86_64.rpm
+  - url: https://rhsm-pulp.corp.redhat.com/content/dist/rhel9/9/x86_64/baseos/os/Packages/s/sg3_utils-1.47-12.el9_9.1.x86_64.rpm
     repoid: rhel-9-for-x86_64-baseos-rpms
-    size: 1030209
-    checksum: sha256:92c1db292a07ec042c0b190f0d3fd30e5534f401f93e9c24749b0c9287f374f0
+    size: 1033295
+    checksum: sha256:7ccf4820974d68032363f661cba9866f8c9753b6fad35c838c6c3bbf29823a5c
     name: sg3_utils
-    evr: 1.47-12.el9
-    sourcerpm: sg3_utils-1.47-12.el9.src.rpm
-  - url: https://rhsm-pulp.corp.redhat.com/content/dist/rhel9/9/x86_64/baseos/os/Packages/s/sg3_utils-libs-1.47-12.el9.x86_64.rpm
+    evr: 1.47-12.el9_9.1
+    sourcerpm: sg3_utils-1.47-12.el9_9.1.src.rpm
+  - url: https://rhsm-pulp.corp.redhat.com/content/dist/rhel9/9/x86_64/baseos/os/Packages/s/sg3_utils-libs-1.47-12.el9_9.1.x86_64.rpm
     repoid: rhel-9-for-x86_64-baseos-rpms
-    size: 110052
-    checksum: sha256:4f1047db5dce35459aade581a45329a5b8ed15848a19a1567da02f4c1a1fd3c7
+    size: 110257
+    checksum: sha256:8a6c114eba8bd57e6888a9a1f5844b5086f480dc6dd8dfe91a2d42fa55781259
     name: sg3_utils-libs
-    evr: 1.47-12.el9
-    sourcerpm: sg3_utils-1.47-12.el9.src.rpm
+    evr: 1.47-12.el9_9.1
+    sourcerpm: sg3_utils-1.47-12.el9_9.1.src.rpm
   - url: https://rhsm-pulp.corp.redhat.com/content/dist/rhel9/9/x86_64/baseos/os/Packages/s/shadow-utils-4.9-17.el9.x86_64.rpm
     repoid: rhel-9-for-x86_64-baseos-rpms
     size: 1257492
@@ -17538,12 +17538,12 @@ arches:
     checksum: sha256:3acdbbd63bd77dd8b18210b9d597bd59ddf455ff728067638c54194ac3a8a32b
     name: setup
     evr: 2.13.7-10.el9
-  - url: https://rhsm-pulp.corp.redhat.com/content/dist/rhel9/9/x86_64/baseos/source/SRPMS/Packages/s/sg3_utils-1.47-12.el9.src.rpm
+  - url: https://rhsm-pulp.corp.redhat.com/content/dist/rhel9/9/x86_64/baseos/source/SRPMS/Packages/s/sg3_utils-1.47-12.el9_9.1.src.rpm
     repoid: rhel-9-for-x86_64-baseos-source-rpms
-    size: 1089416
-    checksum: sha256:7226c560bfbbba963e50a0f719f7af4d1f5918d26193bc0bf2cbc6be7e912be6
+    size: 1095078
+    checksum: sha256:816650787e0c603999e5b4bd6897dff621bd5c1aff4b83230a3d7651dabca894
     name: sg3_utils
-    evr: 1.47-12.el9
+    evr: 1.47-12.el9_9.1
   - url: https://rhsm-pulp.corp.redhat.com/content/dist/rhel9/9/x86_64/baseos/source/SRPMS/Packages/s/shadow-utils-4.9-17.el9.src.rpm
     repoid: rhel-9-for-x86_64-baseos-source-rpms
     size: 1722127
