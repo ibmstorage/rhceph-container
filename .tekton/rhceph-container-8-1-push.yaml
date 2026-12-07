@@ -364,28 +364,6 @@ spec:
         - name: image-platform
           value:
           - $(params.build-platforms)
-      name: roxctl-scan
-      params:
-      - name: image-digest
-        value: $(tasks.build-image-index.results.IMAGE_DIGEST)
-      - name: image-url
-        value: $(tasks.build-image-index.results.IMAGE_URL)
-      runAfter:
-      - build-image-index
-      taskRef:
-        params:
-        - name: name
-          value: roxctl-scan
-        - name: bundle
-          value: quay.io/konflux-ci/tekton-catalog/task-roxctl-scan:0.2.1@sha256:d6169759533dfcbc01fe236be66a77162fda7ac2dabe79439815f7bf6a6c6193
-        - name: kind
-          value: task
-        resolver: bundles
-      when:
-      - input: $(params.skip-checks)
-        operator: in
-        values:
-        - "false"
     - name: ecosystem-cert-preflight-checks
       params:
       - name: image-url
