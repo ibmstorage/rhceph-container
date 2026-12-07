@@ -365,7 +365,7 @@ spec:
         - name: image-platform
           value:
           - $(params.build-platforms)
-      name: roxctl-scan
+      name: clair-scan
       params:
       - name: image-digest
         value: $(tasks.build-image-index.results.IMAGE_DIGEST)
@@ -376,9 +376,9 @@ spec:
       taskRef:
         params:
         - name: name
-          value: roxctl-scan
+          value: clair-scan
         - name: bundle
-          value: quay.io/konflux-ci/tekton-catalog/task-roxctl-scan:0.2.1@sha256:db239b1508bb821097cce6ca7e6fe17c1cf2bd0da7e1f30a2081fc79a4d7f561
+          value: quay.io/konflux-ci/tekton-catalog/task-clair-scan:0.3@sha256:659f3dd973cd84451cff906f37fcc51855973c11e252db6d24c274d839ce882f
         - name: kind
           value: task
         resolver: bundles
