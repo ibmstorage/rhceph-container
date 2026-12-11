@@ -706,7 +706,7 @@ spec:
                # exit 0
               #fi
 
-              # Post the image URL as a comment
+              ## Post the image URL as a comment
               #curl -s -o /dev/null -w "%{http_code}" \
                # -X POST \
                 #-H "Authorization: token $GITHUB_TOKEN" \
