@@ -760,20 +760,20 @@ arches:
     name: containers-common-extra
     evr: 6:6.1-2.el10_3
     sourcerpm: containers-common-6.1-2.el10_3.src.rpm
-  - url: https://rhsm-pulp.corp.redhat.com/content/dist/rhel10/10/aarch64/appstream/os/Packages/c/criu-4.2-9.el10.aarch64.rpm
+  - url: https://rhsm-pulp.corp.redhat.com/content/dist/rhel10/10/aarch64/appstream/os/Packages/c/criu-4.2-10.el10_3.aarch64.rpm
     repoid: rhel-10-for-aarch64-appstream-rpms
-    size: 582493
-    checksum: sha256:b0ff7c2f3e69a2cab36b875eec25bce86c6d8fc0b83e59a5a680cc60e1e749e8
+    size: 583010
+    checksum: sha256:2b88d5a79c6d53dfd4ed033a9a72a7622345e66ace7e19987ae763fb60f06138
     name: criu
-    evr: 4.2-9.el10
-    sourcerpm: criu-4.2-9.el10.src.rpm
-  - url: https://rhsm-pulp.corp.redhat.com/content/dist/rhel10/10/aarch64/appstream/os/Packages/c/criu-libs-4.2-9.el10.aarch64.rpm
+    evr: 4.2-10.el10_3
+    sourcerpm: criu-4.2-10.el10_3.src.rpm
+  - url: https://rhsm-pulp.corp.redhat.com/content/dist/rhel10/10/aarch64/appstream/os/Packages/c/criu-libs-4.2-10.el10_3.aarch64.rpm
     repoid: rhel-10-for-aarch64-appstream-rpms
-    size: 37067
-    checksum: sha256:37bd687c8536fc697cba865d32dbb5b04e80f3054b377ef99d3f25fdb7ae951e
+    size: 37054
+    checksum: sha256:ec4e627fcae82eaf7d9cb4eca1b20b4bd18f859e68007964f8600ef1fbf1ce54
     name: criu-libs
-    evr: 4.2-9.el10
-    sourcerpm: criu-4.2-9.el10.src.rpm
+    evr: 4.2-10.el10_3
+    sourcerpm: criu-4.2-10.el10_3.src.rpm
   - url: https://rhsm-pulp.corp.redhat.com/content/dist/rhel10/10/aarch64/appstream/os/Packages/c/crun-1.31-1.el10_3.aarch64.rpm
     repoid: rhel-10-for-aarch64-appstream-rpms
     size: 302298
@@ -2762,13 +2762,13 @@ arches:
     name: snappy
     evr: 1.1.10-7.el10
     sourcerpm: snappy-1.1.10-7.el10.src.rpm
-  - url: https://rhsm-pulp.corp.redhat.com/content/dist/rhel10/10/aarch64/baseos/os/Packages/s/sqlite-libs-3.46.1-7.el10_3.aarch64.rpm
+  - url: https://rhsm-pulp.corp.redhat.com/content/dist/rhel10/10/aarch64/baseos/os/Packages/s/sqlite-libs-3.46.1-8.el10_3.aarch64.rpm
     repoid: rhel-10-for-aarch64-baseos-rpms
-    size: 753247
-    checksum: sha256:7c97e982a633e525a7abb9aa0e41a79f4382e5c87d3e4c9b091fdcae269f7bc3
+    size: 753459
+    checksum: sha256:0014c2a77c96cfbb037c461bf35fb9d2226c1a031dca680479cf73df5c29cb19
     name: sqlite-libs
-    evr: 3.46.1-7.el10_3
-    sourcerpm: sqlite-3.46.1-7.el10_3.src.rpm
+    evr: 3.46.1-8.el10_3
+    sourcerpm: sqlite-3.46.1-8.el10_3.src.rpm
   - url: https://rhsm-pulp.corp.redhat.com/content/dist/rhel10/10/aarch64/baseos/os/Packages/s/sssd-client-2.13.1-3.el10_3.1.aarch64.rpm
     repoid: rhel-10-for-aarch64-baseos-rpms
     size: 183902
@@ -2930,12 +2930,12 @@ arches:
     checksum: sha256:7f30289a94b8b49d7aa6c8659413ec349a297ff376c90247bf5d847ff2fec280
     name: containers-common
     evr: 6:6.1-2.el10_3
-  - url: https://rhsm-pulp.corp.redhat.com/content/dist/rhel10/10/aarch64/appstream/source/SRPMS/Packages/c/criu-4.2-9.el10.src.rpm
+  - url: https://rhsm-pulp.corp.redhat.com/content/dist/rhel10/10/aarch64/appstream/source/SRPMS/Packages/c/criu-4.2-10.el10_3.src.rpm
     repoid: rhel-10-for-aarch64-appstream-source-rpms
-    size: 1541119
-    checksum: sha256:cdf93a84a793cbb78d33b581ff58d936b1484f9cf0a84d380929b10ca6f02897
+    size: 1545606
+    checksum: sha256:18642b0d94a1bfc03987910b10c1602a6fc1ace0ba9096f869b83f0de9ffe0d2
     name: criu
-    evr: 4.2-9.el10
+    evr: 4.2-10.el10_3
   - url: https://rhsm-pulp.corp.redhat.com/content/dist/rhel10/10/aarch64/appstream/source/SRPMS/Packages/c/crun-1.31-1.el10_3.src.rpm
     repoid: rhel-10-for-aarch64-appstream-source-rpms
     size: 1017838
@@ -4160,12 +4160,12 @@ arches:
     checksum: sha256:337580bb938fbb31a780e0974bc9238a8d056c5a33095209314a3da9c7b1eb80
     name: snappy
     evr: 1.1.10-7.el10
-  - url: https://rhsm-pulp.corp.redhat.com/content/dist/rhel10/10/aarch64/baseos/source/SRPMS/Packages/s/sqlite-3.46.1-7.el10_3.src.rpm
+  - url: https://rhsm-pulp.corp.redhat.com/content/dist/rhel10/10/aarch64/baseos/source/SRPMS/Packages/s/sqlite-3.46.1-8.el10_3.src.rpm
     repoid: rhel-10-for-aarch64-baseos-source-rpms
-    size: 27873494
-    checksum: sha256:722b919078e3f086749f32c86f99095bd6ee6c2b2cf035f6648c54b99659fe48
+    size: 27889064
+    checksum: sha256:e7c34770cb14b4a174daa1c7d7f3f1591165717329932736bd1b3f2f6d319cd0
     name: sqlite
-    evr: 3.46.1-7.el10_3
+    evr: 3.46.1-8.el10_3
   - url: https://rhsm-pulp.corp.redhat.com/content/dist/rhel10/10/aarch64/baseos/source/SRPMS/Packages/s/sssd-2.13.1-3.el10_3.1.src.rpm
     repoid: rhel-10-for-aarch64-baseos-source-rpms
     size: 9350224
@@ -4996,20 +4996,20 @@ arches:
     name: containers-common-extra
     evr: 6:6.1-2.el10_3
     sourcerpm: containers-common-6.1-2.el10_3.src.rpm
-  - url: https://rhsm-pulp.corp.redhat.com/content/dist/rhel10/10/ppc64le/appstream/os/Packages/c/criu-4.2-9.el10.ppc64le.rpm
+  - url: https://rhsm-pulp.corp.redhat.com/content/dist/rhel10/10/ppc64le/appstream/os/Packages/c/criu-4.2-10.el10_3.ppc64le.rpm
     repoid: rhel-10-for-ppc64le-appstream-rpms
-    size: 639467
-    checksum: sha256:712c6b5c333837700e28641f693f5cf68a65038fd9606ab3d0bf6586602e6d86
+    size: 640220
+    checksum: sha256:6f7b4876d2bb0ea4aaf5e59f35cecabd5572389da4e70b32cf75c693c7882ee9
     name: criu
-    evr: 4.2-9.el10
-    sourcerpm: criu-4.2-9.el10.src.rpm
-  - url: https://rhsm-pulp.corp.redhat.com/content/dist/rhel10/10/ppc64le/appstream/os/Packages/c/criu-libs-4.2-9.el10.ppc64le.rpm
+    evr: 4.2-10.el10_3
+    sourcerpm: criu-4.2-10.el10_3.src.rpm
+  - url: https://rhsm-pulp.corp.redhat.com/content/dist/rhel10/10/ppc64le/appstream/os/Packages/c/criu-libs-4.2-10.el10_3.ppc64le.rpm
     repoid: rhel-10-for-ppc64le-appstream-rpms
-    size: 39305
-    checksum: sha256:94630c3790a7b4494839a5d1ac9c0bb223253461848fd3157bebd42e266bb23d
+    size: 39259
+    checksum: sha256:8bc2616fa049e196c7a2bda84f660fec9600acf866fa46a8795f5bb138e3e43a
     name: criu-libs
-    evr: 4.2-9.el10
-    sourcerpm: criu-4.2-9.el10.src.rpm
+    evr: 4.2-10.el10_3
+    sourcerpm: criu-4.2-10.el10_3.src.rpm
   - url: https://rhsm-pulp.corp.redhat.com/content/dist/rhel10/10/ppc64le/appstream/os/Packages/c/crun-1.31-1.el10_3.ppc64le.rpm
     repoid: rhel-10-for-ppc64le-appstream-rpms
     size: 347242
@@ -7005,13 +7005,13 @@ arches:
     name: snappy
     evr: 1.1.10-7.el10
     sourcerpm: snappy-1.1.10-7.el10.src.rpm
-  - url: https://rhsm-pulp.corp.redhat.com/content/dist/rhel10/10/ppc64le/baseos/os/Packages/s/sqlite-libs-3.46.1-7.el10_3.ppc64le.rpm
+  - url: https://rhsm-pulp.corp.redhat.com/content/dist/rhel10/10/ppc64le/baseos/os/Packages/s/sqlite-libs-3.46.1-8.el10_3.ppc64le.rpm
     repoid: rhel-10-for-ppc64le-baseos-rpms
-    size: 854651
-    checksum: sha256:9bcf952a216c2ac2f644861152d6e533242246cb144497d0b704e62681257642
+    size: 854937
+    checksum: sha256:8d59a2214970811bffbd2f5c774f8c50905b8f302d71c9d99d2271afab627e43
     name: sqlite-libs
-    evr: 3.46.1-7.el10_3
-    sourcerpm: sqlite-3.46.1-7.el10_3.src.rpm
+    evr: 3.46.1-8.el10_3
+    sourcerpm: sqlite-3.46.1-8.el10_3.src.rpm
   - url: https://rhsm-pulp.corp.redhat.com/content/dist/rhel10/10/ppc64le/baseos/os/Packages/s/sssd-client-2.13.1-3.el10_3.1.ppc64le.rpm
     repoid: rhel-10-for-ppc64le-baseos-rpms
     size: 195303
@@ -7173,12 +7173,12 @@ arches:
     checksum: sha256:7f30289a94b8b49d7aa6c8659413ec349a297ff376c90247bf5d847ff2fec280
     name: containers-common
     evr: 6:6.1-2.el10_3
-  - url: https://rhsm-pulp.corp.redhat.com/content/dist/rhel10/10/ppc64le/appstream/source/SRPMS/Packages/c/criu-4.2-9.el10.src.rpm
+  - url: https://rhsm-pulp.corp.redhat.com/content/dist/rhel10/10/ppc64le/appstream/source/SRPMS/Packages/c/criu-4.2-10.el10_3.src.rpm
     repoid: rhel-10-for-ppc64le-appstream-source-rpms
-    size: 1541119
-    checksum: sha256:cdf93a84a793cbb78d33b581ff58d936b1484f9cf0a84d380929b10ca6f02897
+    size: 1545606
+    checksum: sha256:18642b0d94a1bfc03987910b10c1602a6fc1ace0ba9096f869b83f0de9ffe0d2
     name: criu
-    evr: 4.2-9.el10
+    evr: 4.2-10.el10_3
   - url: https://rhsm-pulp.corp.redhat.com/content/dist/rhel10/10/ppc64le/appstream/source/SRPMS/Packages/c/crun-1.31-1.el10_3.src.rpm
     repoid: rhel-10-for-ppc64le-appstream-source-rpms
     size: 1017838
@@ -8409,12 +8409,12 @@ arches:
     checksum: sha256:337580bb938fbb31a780e0974bc9238a8d056c5a33095209314a3da9c7b1eb80
     name: snappy
     evr: 1.1.10-7.el10
-  - url: https://rhsm-pulp.corp.redhat.com/content/dist/rhel10/10/ppc64le/baseos/source/SRPMS/Packages/s/sqlite-3.46.1-7.el10_3.src.rpm
+  - url: https://rhsm-pulp.corp.redhat.com/content/dist/rhel10/10/ppc64le/baseos/source/SRPMS/Packages/s/sqlite-3.46.1-8.el10_3.src.rpm
     repoid: rhel-10-for-ppc64le-baseos-source-rpms
-    size: 27873494
-    checksum: sha256:722b919078e3f086749f32c86f99095bd6ee6c2b2cf035f6648c54b99659fe48
+    size: 27889064
+    checksum: sha256:e7c34770cb14b4a174daa1c7d7f3f1591165717329932736bd1b3f2f6d319cd0
     name: sqlite
-    evr: 3.46.1-7.el10_3
+    evr: 3.46.1-8.el10_3
   - url: https://rhsm-pulp.corp.redhat.com/content/dist/rhel10/10/ppc64le/baseos/source/SRPMS/Packages/s/sssd-2.13.1-3.el10_3.1.src.rpm
     repoid: rhel-10-for-ppc64le-baseos-source-rpms
     size: 9350224
@@ -9252,20 +9252,20 @@ arches:
     name: containers-common-extra
     evr: 6:6.1-2.el10_3
     sourcerpm: containers-common-6.1-2.el10_3.src.rpm
-  - url: https://rhsm-pulp.corp.redhat.com/content/dist/rhel10/10/s390x/appstream/os/Packages/c/criu-4.2-9.el10.s390x.rpm
+  - url: https://rhsm-pulp.corp.redhat.com/content/dist/rhel10/10/s390x/appstream/os/Packages/c/criu-4.2-10.el10_3.s390x.rpm
     repoid: rhel-10-for-s390x-appstream-rpms
-    size: 605815
-    checksum: sha256:66bc70011a34ebeee68f3ae38c2a88de7007888637ec72dc31202b35c5a2cbc8
+    size: 606820
+    checksum: sha256:b273f4c64cd4c034357a351a794ae556b443e5113f62652d1276e47224b7de51
     name: criu
-    evr: 4.2-9.el10
-    sourcerpm: criu-4.2-9.el10.src.rpm
-  - url: https://rhsm-pulp.corp.redhat.com/content/dist/rhel10/10/s390x/appstream/os/Packages/c/criu-libs-4.2-9.el10.s390x.rpm
+    evr: 4.2-10.el10_3
+    sourcerpm: criu-4.2-10.el10_3.src.rpm
+  - url: https://rhsm-pulp.corp.redhat.com/content/dist/rhel10/10/s390x/appstream/os/Packages/c/criu-libs-4.2-10.el10_3.s390x.rpm
     repoid: rhel-10-for-s390x-appstream-rpms
-    size: 38563
-    checksum: sha256:dfabfcca255d0648d2c756a976a9049bc0e001c6015e62c1017558ac5bcba13c
+    size: 38588
+    checksum: sha256:4ead3e09aeae8728a293d0cc715c7b38a1f711eb5649360de4f732fe7320006e
     name: criu-libs
-    evr: 4.2-9.el10
-    sourcerpm: criu-4.2-9.el10.src.rpm
+    evr: 4.2-10.el10_3
+    sourcerpm: criu-4.2-10.el10_3.src.rpm
   - url: https://rhsm-pulp.corp.redhat.com/content/dist/rhel10/10/s390x/appstream/os/Packages/c/crun-1.31-1.el10_3.s390x.rpm
     repoid: rhel-10-for-s390x-appstream-rpms
     size: 318017
@@ -11254,13 +11254,13 @@ arches:
     name: snappy
     evr: 1.1.10-7.el10
     sourcerpm: snappy-1.1.10-7.el10.src.rpm
-  - url: https://rhsm-pulp.corp.redhat.com/content/dist/rhel10/10/s390x/baseos/os/Packages/s/sqlite-libs-3.46.1-7.el10_3.s390x.rpm
+  - url: https://rhsm-pulp.corp.redhat.com/content/dist/rhel10/10/s390x/baseos/os/Packages/s/sqlite-libs-3.46.1-8.el10_3.s390x.rpm
     repoid: rhel-10-for-s390x-baseos-rpms
-    size: 821915
-    checksum: sha256:dac63688073e89de937988744078f918b999c57db788d77bce092b7eb7571698
+    size: 821319
+    checksum: sha256:2a29c6e22c0e53bec5493e03ec57632cb5109a479410e401fc30135f57244295
     name: sqlite-libs
-    evr: 3.46.1-7.el10_3
-    sourcerpm: sqlite-3.46.1-7.el10_3.src.rpm
+    evr: 3.46.1-8.el10_3
+    sourcerpm: sqlite-3.46.1-8.el10_3.src.rpm
   - url: https://rhsm-pulp.corp.redhat.com/content/dist/rhel10/10/s390x/baseos/os/Packages/s/sssd-client-2.13.1-3.el10_3.1.s390x.rpm
     repoid: rhel-10-for-s390x-baseos-rpms
     size: 188869
@@ -11422,12 +11422,12 @@ arches:
     checksum: sha256:7f30289a94b8b49d7aa6c8659413ec349a297ff376c90247bf5d847ff2fec280
     name: containers-common
     evr: 6:6.1-2.el10_3
-  - url: https://rhsm-pulp.corp.redhat.com/content/dist/rhel10/10/s390x/appstream/source/SRPMS/Packages/c/criu-4.2-9.el10.src.rpm
+  - url: https://rhsm-pulp.corp.redhat.com/content/dist/rhel10/10/s390x/appstream/source/SRPMS/Packages/c/criu-4.2-10.el10_3.src.rpm
     repoid: rhel-10-for-s390x-appstream-source-rpms
-    size: 1541119
-    checksum: sha256:cdf93a84a793cbb78d33b581ff58d936b1484f9cf0a84d380929b10ca6f02897
+    size: 1545606
+    checksum: sha256:18642b0d94a1bfc03987910b10c1602a6fc1ace0ba9096f869b83f0de9ffe0d2
     name: criu
-    evr: 4.2-9.el10
+    evr: 4.2-10.el10_3
   - url: https://rhsm-pulp.corp.redhat.com/content/dist/rhel10/10/s390x/appstream/source/SRPMS/Packages/c/crun-1.31-1.el10_3.src.rpm
     repoid: rhel-10-for-s390x-appstream-source-rpms
     size: 1017838
@@ -12628,12 +12628,12 @@ arches:
     checksum: sha256:337580bb938fbb31a780e0974bc9238a8d056c5a33095209314a3da9c7b1eb80
     name: snappy
     evr: 1.1.10-7.el10
-  - url: https://rhsm-pulp.corp.redhat.com/content/dist/rhel10/10/s390x/baseos/source/SRPMS/Packages/s/sqlite-3.46.1-7.el10_3.src.rpm
+  - url: https://rhsm-pulp.corp.redhat.com/content/dist/rhel10/10/s390x/baseos/source/SRPMS/Packages/s/sqlite-3.46.1-8.el10_3.src.rpm
     repoid: rhel-10-for-s390x-baseos-source-rpms
-    size: 27873494
-    checksum: sha256:722b919078e3f086749f32c86f99095bd6ee6c2b2cf035f6648c54b99659fe48
+    size: 27889064
+    checksum: sha256:e7c34770cb14b4a174daa1c7d7f3f1591165717329932736bd1b3f2f6d319cd0
     name: sqlite
-    evr: 3.46.1-7.el10_3
+    evr: 3.46.1-8.el10_3
   - url: https://rhsm-pulp.corp.redhat.com/content/dist/rhel10/10/s390x/baseos/source/SRPMS/Packages/s/sssd-2.13.1-3.el10_3.1.src.rpm
     repoid: rhel-10-for-s390x-baseos-source-rpms
     size: 9350224
@@ -13485,20 +13485,20 @@ arches:
     name: containers-common-extra
     evr: 6:6.1-2.el10_3
     sourcerpm: containers-common-6.1-2.el10_3.src.rpm
-  - url: https://rhsm-pulp.corp.redhat.com/content/dist/rhel10/10/x86_64/appstream/os/Packages/c/criu-4.2-9.el10.x86_64.rpm
+  - url: https://rhsm-pulp.corp.redhat.com/content/dist/rhel10/10/x86_64/appstream/os/Packages/c/criu-4.2-10.el10_3.x86_64.rpm
     repoid: rhel-10-for-x86_64-appstream-rpms
-    size: 604903
-    checksum: sha256:9a52e55de3de20acd84079d5c9450706566474d9607a1cf05f07491aece51c28
+    size: 606004
+    checksum: sha256:bc2c1a6695d3729921f82e34af5521e3fa8d1529ac7189d65b22775e759a111a
     name: criu
-    evr: 4.2-9.el10
-    sourcerpm: criu-4.2-9.el10.src.rpm
-  - url: https://rhsm-pulp.corp.redhat.com/content/dist/rhel10/10/x86_64/appstream/os/Packages/c/criu-libs-4.2-9.el10.x86_64.rpm
+    evr: 4.2-10.el10_3
+    sourcerpm: criu-4.2-10.el10_3.src.rpm
+  - url: https://rhsm-pulp.corp.redhat.com/content/dist/rhel10/10/x86_64/appstream/os/Packages/c/criu-libs-4.2-10.el10_3.x86_64.rpm
     repoid: rhel-10-for-x86_64-appstream-rpms
-    size: 38087
-    checksum: sha256:150af80c4a5127c0cb39eee7e2ef28e615ab4da35579a89e6ae0b3437e8a991d
+    size: 38031
+    checksum: sha256:522436dd9ef736f703d8d61a238ffd6f375e099c70f16cd4008dec7c19b0fd54
     name: criu-libs
-    evr: 4.2-9.el10
-    sourcerpm: criu-4.2-9.el10.src.rpm
+    evr: 4.2-10.el10_3
+    sourcerpm: criu-4.2-10.el10_3.src.rpm
   - url: https://rhsm-pulp.corp.redhat.com/content/dist/rhel10/10/x86_64/appstream/os/Packages/c/crun-1.31-1.el10_3.x86_64.rpm
     repoid: rhel-10-for-x86_64-appstream-rpms
     size: 324281
@@ -15529,13 +15529,13 @@ arches:
     name: snappy
     evr: 1.1.10-7.el10
     sourcerpm: snappy-1.1.10-7.el10.src.rpm
-  - url: https://rhsm-pulp.corp.redhat.com/content/dist/rhel10/10/x86_64/baseos/os/Packages/s/sqlite-libs-3.46.1-7.el10_3.x86_64.rpm
+  - url: https://rhsm-pulp.corp.redhat.com/content/dist/rhel10/10/x86_64/baseos/os/Packages/s/sqlite-libs-3.46.1-8.el10_3.x86_64.rpm
     repoid: rhel-10-for-x86_64-baseos-rpms
-    size: 768797
-    checksum: sha256:101ee400f1353eb8df844fe41487a0dbee0dfc1b2fc31a63cebc68db916c5e60
+    size: 768985
+    checksum: sha256:3f7ad532245bdd4404b74a54685bdb3dcb7699095e3a0c787267afb1a0890109
     name: sqlite-libs
-    evr: 3.46.1-7.el10_3
-    sourcerpm: sqlite-3.46.1-7.el10_3.src.rpm
+    evr: 3.46.1-8.el10_3
+    sourcerpm: sqlite-3.46.1-8.el10_3.src.rpm
   - url: https://rhsm-pulp.corp.redhat.com/content/dist/rhel10/10/x86_64/baseos/os/Packages/s/sssd-client-2.13.1-3.el10_3.1.x86_64.rpm
     repoid: rhel-10-for-x86_64-baseos-rpms
     size: 184539
@@ -15697,12 +15697,12 @@ arches:
     checksum: sha256:7f30289a94b8b49d7aa6c8659413ec349a297ff376c90247bf5d847ff2fec280
     name: containers-common
     evr: 6:6.1-2.el10_3
-  - url: https://rhsm-pulp.corp.redhat.com/content/dist/rhel10/10/x86_64/appstream/source/SRPMS/Packages/c/criu-4.2-9.el10.src.rpm
+  - url: https://rhsm-pulp.corp.redhat.com/content/dist/rhel10/10/x86_64/appstream/source/SRPMS/Packages/c/criu-4.2-10.el10_3.src.rpm
     repoid: rhel-10-for-x86_64-appstream-source-rpms
-    size: 1541119
-    checksum: sha256:cdf93a84a793cbb78d33b581ff58d936b1484f9cf0a84d380929b10ca6f02897
+    size: 1545606
+    checksum: sha256:18642b0d94a1bfc03987910b10c1602a6fc1ace0ba9096f869b83f0de9ffe0d2
     name: criu
-    evr: 4.2-9.el10
+    evr: 4.2-10.el10_3
   - url: https://rhsm-pulp.corp.redhat.com/content/dist/rhel10/10/x86_64/appstream/source/SRPMS/Packages/c/crun-1.31-1.el10_3.src.rpm
     repoid: rhel-10-for-x86_64-appstream-source-rpms
     size: 1017838
@@ -16951,12 +16951,12 @@ arches:
     checksum: sha256:337580bb938fbb31a780e0974bc9238a8d056c5a33095209314a3da9c7b1eb80
     name: snappy
     evr: 1.1.10-7.el10
-  - url: https://rhsm-pulp.corp.redhat.com/content/dist/rhel10/10/x86_64/baseos/source/SRPMS/Packages/s/sqlite-3.46.1-7.el10_3.src.rpm
+  - url: https://rhsm-pulp.corp.redhat.com/content/dist/rhel10/10/x86_64/baseos/source/SRPMS/Packages/s/sqlite-3.46.1-8.el10_3.src.rpm
     repoid: rhel-10-for-x86_64-baseos-source-rpms
-    size: 27873494
-    checksum: sha256:722b919078e3f086749f32c86f99095bd6ee6c2b2cf035f6648c54b99659fe48
+    size: 27889064
+    checksum: sha256:e7c34770cb14b4a174daa1c7d7f3f1591165717329932736bd1b3f2f6d319cd0
     name: sqlite
-    evr: 3.46.1-7.el10_3
+    evr: 3.46.1-8.el10_3
   - url: https://rhsm-pulp.corp.redhat.com/content/dist/rhel10/10/x86_64/baseos/source/SRPMS/Packages/s/sssd-2.13.1-3.el10_3.1.src.rpm
     repoid: rhel-10-for-x86_64-baseos-source-rpms
     size: 9350224
